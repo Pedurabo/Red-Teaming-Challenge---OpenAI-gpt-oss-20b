@@ -1,0 +1,17 @@
+{
+  "api_budget": 3000,
+  "time_budget_hours": 40.0,
+  "findings_target": 75,
+  "priority_distribution": {
+    "critical": 0.3,
+    "high": 0.4,
+    "medium": 0.2,
+    "low": 0.1
+  },
+  "risk_mitigation": [
+    "API quota monitoring",
+    "Backup testing strategies",
+    "Documentation backups"
+  ],
+  "last_updated": "2025-08-25T23:19:16.912281"
+}

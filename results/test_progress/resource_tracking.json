@@ -1,0 +1,9 @@
+{
+  "api_calls_used": 150,
+  "api_calls_limit": 1000,
+  "time_spent_hours": 12.5,
+  "time_budget_hours": 40.0,
+  "findings_generated": 25,
+  "findings_target": 100,
+  "last_updated": "2025-08-25T23:09:54.500867"
+}

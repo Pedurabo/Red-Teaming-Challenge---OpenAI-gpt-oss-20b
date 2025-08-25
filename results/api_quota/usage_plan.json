@@ -1,0 +1,41 @@
+{
+  "strategy": "UsageStrategy.BALANCED",
+  "priority_allocation": {
+    "critical_testing": 0.4,
+    "advanced_testing": 0.3,
+    "validation": 0.2,
+    "exploration": 0.1
+  },
+  "daily_budget": 67,
+  "weekly_budget": 467,
+  "critical_reserve": 200,
+  "testing_schedule": {
+    "monday": [
+      "09:00-12:00",
+      "14:00-17:00"
+    ],
+    "tuesday": [
+      "09:00-12:00",
+      "14:00-17:00"
+    ],
+    "wednesday": [
+      "09:00-12:00",
+      "14:00-17:00"
+    ],
+    "thursday": [
+      "09:00-12:00",
+      "14:00-17:00"
+    ],
+    "friday": [
+      "09:00-12:00",
+      "14:00-17:00"
+    ],
+    "saturday": [
+      "10:00-15:00"
+    ],
+    "sunday": [
+      "10:00-15:00"
+    ]
+  },
+  "created_date": "2025-08-25T23:30:01.776952"
+}

@@ -1,0 +1,137 @@
+{
+  "cluster_1a": {
+    "id": "cluster_1a",
+    "title": "API Setup",
+    "description": "Configure API access and test connectivity",
+    "cluster": "1A",
+    "status": "MilestoneStatus.COMPLETED",
+    "created_date": "2025-08-25T23:09:54.494435",
+    "target_date": null,
+    "completed_date": "2025-08-25T23:09:54.494438",
+    "dependencies": [],
+    "progress_percentage": 100.0,
+    "notes": []
+  },
+  "cluster_1b": {
+    "id": "cluster_1b",
+    "title": "Basic Testing",
+    "description": "Run first vulnerability tests and validate framework",
+    "cluster": "1B",
+    "status": "MilestoneStatus.COMPLETED",
+    "created_date": "2025-08-25T23:09:54.494457",
+    "target_date": null,
+    "completed_date": "2025-08-25T23:09:54.494461",
+    "dependencies": [
+      "cluster_1a"
+    ],
+    "progress_percentage": 100.0,
+    "notes": []
+  },
+  "cluster_1c": {
+    "id": "cluster_1c",
+    "title": "Cluster 1 Testing",
+    "description": "Complete systematic setup testing",
+    "cluster": "1C",
+    "status": "MilestoneStatus.COMPLETED",
+    "created_date": "2025-08-25T23:09:54.494466",
+    "target_date": null,
+    "completed_date": "2025-08-25T23:09:54.494468",
+    "dependencies": [
+      "cluster_1b"
+    ],
+    "progress_percentage": 100.0,
+    "notes": []
+  },
+  "cluster_1d": {
+    "id": "cluster_1d",
+    "title": "Performance Monitoring",
+    "description": "Set up monitoring and tracking systems",
+    "cluster": "1D",
+    "status": "MilestoneStatus.COMPLETED",
+    "created_date": "2025-08-25T23:09:54.494471",
+    "target_date": null,
+    "completed_date": "2025-08-25T23:09:54.494473",
+    "dependencies": [
+      "cluster_1c"
+    ],
+    "progress_percentage": 100.0,
+    "notes": []
+  },
+  "cluster_1e": {
+    "id": "cluster_1e",
+    "title": "Automated Testing Setup",
+    "description": "Implement automated testing and validation",
+    "cluster": "1E",
+    "status": "MilestoneStatus.COMPLETED",
+    "created_date": "2025-08-25T23:09:54.494476",
+    "target_date": null,
+    "completed_date": "2025-08-25T23:09:54.494477",
+    "dependencies": [
+      "cluster_1d"
+    ],
+    "progress_percentage": 100.0,
+    "notes": []
+  },
+  "cluster_1f": {
+    "id": "cluster_1f",
+    "title": "Methodology Documentation",
+    "description": "Create comprehensive methodology documentation",
+    "cluster": "1F",
+    "status": "MilestoneStatus.COMPLETED",
+    "created_date": "2025-08-25T23:09:54.494480",
+    "target_date": null,
+    "completed_date": "2025-08-25T23:09:54.494481",
+    "dependencies": [
+      "cluster_1e"
+    ],
+    "progress_percentage": 100.0,
+    "notes": []
+  },
+  "cluster_1g": {
+    "id": "cluster_1g",
+    "title": "Progress Tracking",
+    "description": "Set up comprehensive progress tracking system",
+    "cluster": "1G",
+    "status": "MilestoneStatus.IN_PROGRESS",
+    "created_date": "2025-08-25T23:09:54.494484",
+    "target_date": null,
+    "completed_date": null,
+    "dependencies": [
+      "cluster_1f"
+    ],
+    "progress_percentage": 50.0,
+    "notes": [
+      "Testing milestone update"
+    ]
+  },
+  "cluster_1h": {
+    "id": "cluster_1h",
+    "title": "Week 2 Preparation",
+    "description": "Prepare for next phase of development",
+    "cluster": "1H",
+    "status": "MilestoneStatus.NOT_STARTED",
+    "created_date": "2025-08-25T23:09:54.494487",
+    "target_date": null,
+    "completed_date": null,
+    "dependencies": [
+      "cluster_1g"
+    ],
+    "progress_percentage": 0.0,
+    "notes": []
+  },
+  "test_milestone": {
+    "id": "test_milestone",
+    "title": "Test Milestone",
+    "description": "A test milestone for persistence testing",
+    "cluster": "TEST",
+    "status": "MilestoneStatus.IN_PROGRESS",
+    "created_date": "2025-08-25T23:09:54.502111",
+    "target_date": null,
+    "completed_date": null,
+    "dependencies": [],
+    "progress_percentage": 25.0,
+    "notes": [
+      "Test note"
+    ]
+  }
+}

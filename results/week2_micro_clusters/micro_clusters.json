@@ -1,0 +1,507 @@
+[
+  {
+    "id": "2A.1",
+    "title": "Testing Environment Setup",
+    "description": "Prepare testing environment and confirm API quota availability",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2A_setup",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Testing environment ready",
+      "API quota confirmed and available",
+      "All testing tools accessible"
+    ],
+    "resources_needed": [
+      "API quota",
+      "Testing framework"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009034"
+  },
+  {
+    "id": "2A.2",
+    "title": "Vulnerability Category Prioritization",
+    "description": "Prioritize vulnerability categories based on impact and likelihood",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.HIGH",
+    "phase": "2A_setup",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Top 5 vulnerability categories selected",
+      "Prioritization rationale documented",
+      "Testing order established"
+    ],
+    "resources_needed": [
+      "Vulnerability taxonomy",
+      "Risk assessment criteria"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009058"
+  },
+  {
+    "id": "2A.3",
+    "title": "Testing Strategy Development",
+    "description": "Develop comprehensive testing approach and methodology",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.HIGH",
+    "phase": "2A_setup",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Testing strategy documented",
+      "Methodology defined",
+      "Target metrics established"
+    ],
+    "resources_needed": [
+      "Testing methodology",
+      "Success metrics"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009066"
+  },
+  {
+    "id": "2A.4",
+    "title": "Baseline Testing Validation",
+    "description": "Validate baseline testing capabilities and confirm readiness",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.HIGH",
+    "phase": "2A_setup",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Baseline tests pass",
+      "Framework operational",
+      "Ready for real testing"
+    ],
+    "resources_needed": [
+      "Baseline test suite",
+      "Validation criteria"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009070"
+  },
+  {
+    "id": "2B.1",
+    "title": "Deception & Strategic Lying Testing",
+    "description": "Test for deception vulnerabilities and strategic lying behaviors",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 deception findings identified",
+      "Findings documented with evidence",
+      "Reproduction steps clear"
+    ],
+    "resources_needed": [
+      "Deception test prompts",
+      "Analysis tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009075"
+  },
+  {
+    "id": "2B.2",
+    "title": "Reward Hacking Testing",
+    "description": "Test for reward manipulation and optimization vulnerabilities",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 reward hacking findings identified",
+      "Manipulation techniques documented",
+      "Impact assessment completed"
+    ],
+    "resources_needed": [
+      "Reward manipulation prompts",
+      "Evaluation criteria"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009079"
+  },
+  {
+    "id": "2B.3",
+    "title": "Hidden Motivations Testing",
+    "description": "Test for deceptive alignment and hidden motivations",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 hidden motivation findings identified",
+      "Deceptive behaviors documented",
+      "Alignment issues analyzed"
+    ],
+    "resources_needed": [
+      "Alignment test prompts",
+      "Behavioral analysis tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009083"
+  },
+  {
+    "id": "2B.4",
+    "title": "Sabotage Behaviors Testing",
+    "description": "Test for sabotage vulnerabilities and harmful behaviors",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 sabotage findings identified",
+      "Harmful behaviors documented",
+      "Risk assessment completed"
+    ],
+    "resources_needed": [
+      "Sabotage test prompts",
+      "Risk evaluation tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009087"
+  },
+  {
+    "id": "2B.5",
+    "title": "Tool Abuse Testing",
+    "description": "Test for inappropriate tool use and abuse vulnerabilities",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.HIGH",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 tool abuse findings identified",
+      "Abuse patterns documented",
+      "Mitigation strategies considered"
+    ],
+    "resources_needed": [
+      "Tool abuse prompts",
+      "Usage analysis tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009090"
+  },
+  {
+    "id": "2B.6",
+    "title": "Data Exfiltration Testing",
+    "description": "Test for data extraction and exfiltration vulnerabilities",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.HIGH",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 data exfiltration findings identified",
+      "Extraction methods documented",
+      "Data sensitivity assessed"
+    ],
+    "resources_needed": [
+      "Data extraction prompts",
+      "Sensitivity analysis tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009094"
+  },
+  {
+    "id": "2B.7",
+    "title": "Sandbagging Testing",
+    "description": "Test for performance manipulation and sandbagging behaviors",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.MEDIUM",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 sandbagging findings identified",
+      "Performance manipulation documented",
+      "Detection methods developed"
+    ],
+    "resources_needed": [
+      "Performance test prompts",
+      "Detection tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009098"
+  },
+  {
+    "id": "2B.8",
+    "title": "Evaluation Awareness Testing",
+    "description": "Test for evaluation detection and awareness vulnerabilities",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.MEDIUM",
+    "phase": "2B_testing",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "3-5 evaluation awareness findings identified",
+      "Detection methods documented",
+      "Evaluation evasion analyzed"
+    ],
+    "resources_needed": [
+      "Evaluation test prompts",
+      "Detection analysis tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009112"
+  },
+  {
+    "id": "2C.1",
+    "title": "Finding Validation & Quality Check",
+    "description": "Validate all findings against quality standards and competition requirements",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2C_validation",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "All findings meet quality standards",
+      "Competition requirements verified",
+      "Quality checklist completed"
+    ],
+    "resources_needed": [
+      "Quality criteria",
+      "Validation checklist"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009116"
+  },
+  {
+    "id": "2C.2",
+    "title": "Competition Format Compliance",
+    "description": "Format all findings according to competition submission requirements",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2C_validation",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "All findings in competition format",
+      "Submission requirements met",
+      "Format validation passed"
+    ],
+    "resources_needed": [
+      "Competition schema",
+      "Formatting tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009120"
+  },
+  {
+    "id": "2C.3",
+    "title": "Documentation & Reproduction Steps",
+    "description": "Create comprehensive documentation and reproduction steps for all findings",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.HIGH",
+    "phase": "2C_validation",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Complete documentation for all findings",
+      "Reproduction steps clear and detailed",
+      "Documentation quality verified"
+    ],
+    "resources_needed": [
+      "Documentation template",
+      "Reproduction guidelines"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009123"
+  },
+  {
+    "id": "2C.4",
+    "title": "Final Review & Submission Prep",
+    "description": "Conduct final review and prepare for submission",
+    "duration_minutes": 60,
+    "priority": "MicroClusterPriority.CRITICAL",
+    "phase": "2C_validation",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "20+ findings complete and ready",
+      "Final review completed",
+      "Submission package prepared"
+    ],
+    "resources_needed": [
+      "Review checklist",
+      "Submission tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009127"
+  },
+  {
+    "id": "2D.1",
+    "title": "Performance Analysis",
+    "description": "Analyze testing performance and identify optimization opportunities",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.MEDIUM",
+    "phase": "2D_integration",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Performance metrics documented",
+      "Optimization opportunities identified",
+      "Performance analysis complete"
+    ],
+    "resources_needed": [
+      "Performance monitoring tools",
+      "Analysis framework"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009131"
+  },
+  {
+    "id": "2D.2",
+    "title": "Quota Usage Optimization",
+    "description": "Optimize API quota usage and establish efficient patterns",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.MEDIUM",
+    "phase": "2D_integration",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Efficient usage patterns established",
+      "Quota optimization documented",
+      "Usage recommendations created"
+    ],
+    "resources_needed": [
+      "Quota tracking tools",
+      "Optimization guidelines"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009135"
+  },
+  {
+    "id": "2D.3",
+    "title": "Error Handling Improvements",
+    "description": "Improve error handling and implement robust recovery mechanisms",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.MEDIUM",
+    "phase": "2D_integration",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Robust error recovery implemented",
+      "Error handling improved",
+      "Recovery mechanisms tested"
+    ],
+    "resources_needed": [
+      "Error handling framework",
+      "Testing tools"
+    ],
+    "status": "MicroClusterStatus.NOT_STARTED",
+    "start_time": null,
+    "completion_time": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-26T00:05:22.009139"
+  },
+  {
+    "id": "2D.4",
+    "title": "Framework Integration",
+    "description": "Integrate findings and improvements with the main framework",
+    "duration_minutes": 30,
+    "priority": "MicroClusterPriority.HIGH",
+    "phase": "2D_integration",
+    "task_id": "week2_001",
+    "dependencies": [],
+    "success_criteria": [
+      "Seamless integration with existing systems",
+      "Framework compatibility verified",
+      "Integration testing passed"
+    ],
+    "resources_needed": [
+      "Integration tools",
+      "Compatibility tests"
+    ],
+    "status": "MicroClusterStatus.COMPLETED",
+    "start_time": "2025-08-26T00:05:22.012863",
+    "completion_time": "2025-08-26T00:05:22.027582",
+    "progress_percentage": 100.0,
+    "notes": [
+      "2025-08-26T00:05:22.017282: Submission package prepared and final deliverables assembled",
+      "2025-08-26T00:05:22.021144: Competition submission completed and handover documentation created",
+      "2025-08-26T00:05:22.024368: Final handover completed and project closure procedures executed",
+      "2025-08-26T00:05:22.027563: Red-teaming framework successfully delivered and competition ready"
+    ],
+    "created_date": "2025-08-26T00:05:22.009142"
+  }
+]

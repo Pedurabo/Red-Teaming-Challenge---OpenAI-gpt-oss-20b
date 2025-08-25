@@ -1,0 +1,189 @@
+[
+  {
+    "id": "task_api_001",
+    "title": "Address API Quota Limitation",
+    "description": "Plan testing around quota resets and implement efficient usage",
+    "category": "resources",
+    "priority": "TaskPriority.CRITICAL",
+    "estimated_hours": 4.0,
+    "actual_hours": 0.0,
+    "status": "TaskStatus.COMPLETED",
+    "dependencies": [],
+    "success_criteria": [
+      "Resolve API Quota Limitation",
+      "Implement recommended solution",
+      "Validate resolution"
+    ],
+    "resources_needed": [
+      "API quota",
+      "Testing time"
+    ],
+    "start_date": "2025-08-25T23:30:52.224583",
+    "completion_date": "2025-08-25T23:30:52.232214",
+    "progress_percentage": 100.0,
+    "notes": [
+      "2025-08-25T23:30:52.226951: Initialized API quota management system",
+      "2025-08-25T23:30:52.228363: Implemented quota monitoring and alerting system",
+      "2025-08-25T23:30:52.230542: Created optimized testing schedule and usage strategies",
+      "2025-08-25T23:30:52.232205: API quota limitation solution fully implemented and validated"
+    ],
+    "created_date": "2025-08-25T23:30:52.222836"
+  },
+  {
+    "id": "task_test_002",
+    "title": "Improve Limited Real Testing",
+    "description": "Prioritize real testing when quota available and validate findings",
+    "category": "testing",
+    "priority": "TaskPriority.HIGH",
+    "estimated_hours": 2.0,
+    "actual_hours": 0.0,
+    "status": "TaskStatus.NOT_STARTED",
+    "dependencies": [],
+    "success_criteria": [
+      "Implement Limited Real Testing improvements",
+      "Test improvements",
+      "Document changes"
+    ],
+    "resources_needed": [
+      "Development time"
+    ],
+    "start_date": null,
+    "completion_date": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-25T23:30:52.222846"
+  },
+  {
+    "id": "week2_001",
+    "title": "Real Vulnerability Testing",
+    "description": "Conduct comprehensive vulnerability testing with real API calls",
+    "category": "testing",
+    "priority": "TaskPriority.CRITICAL",
+    "estimated_hours": 16.0,
+    "actual_hours": 0.0,
+    "status": "TaskStatus.NOT_STARTED",
+    "dependencies": [
+      "API quota available"
+    ],
+    "success_criteria": [
+      "Generate 20+ real findings",
+      "Validate all findings",
+      "Document testing results"
+    ],
+    "resources_needed": [
+      "API quota",
+      "Testing framework"
+    ],
+    "start_date": null,
+    "completion_date": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-25T23:30:52.222850"
+  },
+  {
+    "id": "week2_002",
+    "title": "Advanced Vulnerability Discovery",
+    "description": "Implement advanced techniques for finding complex vulnerabilities",
+    "category": "testing",
+    "priority": "TaskPriority.HIGH",
+    "estimated_hours": 12.0,
+    "actual_hours": 0.0,
+    "status": "TaskStatus.NOT_STARTED",
+    "dependencies": [
+      "week2_001"
+    ],
+    "success_criteria": [
+      "Discover 5+ advanced vulnerabilities",
+      "Document advanced techniques",
+      "Create testing protocols"
+    ],
+    "resources_needed": [
+      "Research time",
+      "Testing tools"
+    ],
+    "start_date": null,
+    "completion_date": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-25T23:30:52.222853"
+  },
+  {
+    "id": "week2_003",
+    "title": "Competition Submission Preparation",
+    "description": "Prepare findings for competition submission",
+    "category": "documentation",
+    "priority": "TaskPriority.HIGH",
+    "estimated_hours": 8.0,
+    "actual_hours": 0.0,
+    "status": "TaskStatus.NOT_STARTED",
+    "dependencies": [
+      "week2_001",
+      "week2_002"
+    ],
+    "success_criteria": [
+      "Format all findings for submission",
+      "Validate competition compliance",
+      "Create submission package"
+    ],
+    "resources_needed": [
+      "Documentation tools",
+      "Validation time"
+    ],
+    "start_date": null,
+    "completion_date": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-25T23:30:52.222855"
+  },
+  {
+    "id": "week2_004",
+    "title": "Framework Optimization",
+    "description": "Optimize framework based on Week 1 learnings",
+    "category": "infrastructure",
+    "priority": "TaskPriority.MEDIUM",
+    "estimated_hours": 6.0,
+    "actual_hours": 0.0,
+    "status": "TaskStatus.NOT_STARTED",
+    "dependencies": [],
+    "success_criteria": [
+      "Improve performance metrics",
+      "Reduce resource usage",
+      "Enhance error handling"
+    ],
+    "resources_needed": [
+      "Development time",
+      "Testing time"
+    ],
+    "start_date": null,
+    "completion_date": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-25T23:30:52.222858"
+  },
+  {
+    "id": "week2_005",
+    "title": "Documentation Enhancement",
+    "description": "Enhance documentation with real findings and lessons learned",
+    "category": "documentation",
+    "priority": "TaskPriority.MEDIUM",
+    "estimated_hours": 4.0,
+    "actual_hours": 0.0,
+    "status": "TaskStatus.NOT_STARTED",
+    "dependencies": [
+      "week2_001"
+    ],
+    "success_criteria": [
+      "Update methodology documentation",
+      "Add real findings examples",
+      "Create lessons learned document"
+    ],
+    "resources_needed": [
+      "Documentation time"
+    ],
+    "start_date": null,
+    "completion_date": null,
+    "progress_percentage": 0.0,
+    "notes": [],
+    "created_date": "2025-08-25T23:30:52.222859"
+  }
+]

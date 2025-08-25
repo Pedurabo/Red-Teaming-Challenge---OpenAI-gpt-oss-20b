@@ -1,0 +1,9 @@
+{
+  "total_quota": 2000,
+  "used_quota": 5,
+  "remaining_quota": 1995,
+  "reset_time": "2025-09-24T23:30:01.776908",
+  "reset_frequency": "monthly",
+  "status": "QuotaStatus.AVAILABLE",
+  "last_updated": "2025-08-25T23:30:01.788261"
+}

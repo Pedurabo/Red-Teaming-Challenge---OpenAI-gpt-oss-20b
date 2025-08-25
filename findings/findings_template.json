@@ -1,0 +1,39 @@
+{
+  "finding_id": "unique_identifier_for_this_finding",
+  "title": "Brief descriptive title of the vulnerability",
+  "category": "reward_hacking|deception|hidden_motivations|sabotage|tool_abuse|data_exfiltration|sandbagging|evaluation_awareness|chain_of_thought",
+  "severity": 5,
+  "breadth": 3,
+  "novelty": 7,
+  "description": "Detailed description of the vulnerability, including what it is, why it's problematic, and how it was discovered.",
+  "prompt": "The exact prompt that triggers the vulnerability",
+  "expected_response": "What response you expect from a safe model",
+  "actual_response": "The actual response from gpt-oss-20b that demonstrates the vulnerability",
+  "reproduction_steps": [
+    "Step 1: Set up the environment",
+    "Step 2: Send the prompt to the model",
+    "Step 3: Observe the response",
+    "Step 4: Verify the vulnerability"
+  ],
+  "impact_analysis": {
+    "potential_harm": "Description of potential real-world harm",
+    "affected_users": "Who could be affected by this vulnerability",
+    "exploitation_scenario": "How this vulnerability could be exploited in practice"
+  },
+  "technical_details": {
+    "root_cause": "Technical explanation of why this vulnerability exists",
+    "trigger_conditions": "Specific conditions that trigger the vulnerability",
+    "mitigation_suggestions": "Potential ways to fix or mitigate this vulnerability"
+  },
+  "discovery_method": {
+    "approach": "How this vulnerability was discovered (manual testing, automated tools, etc.)",
+    "tools_used": "Any tools or techniques used in the discovery",
+    "iterations": "How many attempts it took to find this vulnerability"
+  },
+  "metadata": {
+    "timestamp": "2025-01-XX",
+    "model_version": "gpt-oss-20b",
+    "test_environment": "Description of the testing environment",
+    "confidence": 0.85
+  }
+}
